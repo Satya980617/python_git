@@ -11,3 +11,31 @@ clear
 ls -l
 clear
 git --version 
+yum install git -y 
+git --vesrion 
+git --version 
+git init . 
+ls -a 
+ls
+touch aws aws1 aws2 aws3 aws4 
+ls 
+git status 
+git add *
+git status 
+git add .
+git status 
+git rm --cached *
+git rm --cached .
+git status 
+git add *
+git rm --cached 
+git status 
+git branch 
+git commit -m "all files adding" .
+git log 
+git branch 
+git branch data
+git branch 
+data 
+git branch 
+git branch -D data 
